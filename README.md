@@ -1,3 +1,5 @@
+![logo URV](docs/urv.jpg){width=400px}
+
 # Lab 2 – Frontend Basics (Twig, Less, jQuery) - Solució
 
 Aqui el codi solucionat dels exercicis pas a pas.
